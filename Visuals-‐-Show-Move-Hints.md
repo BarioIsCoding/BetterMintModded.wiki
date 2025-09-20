@@ -2,12 +2,12 @@ The "Show Move Hints"ᴮᴹᴹ option, also known as "Show Hints"ᴮᴹ'ᶜᴹ o
 
 * Intelligent Move - `#ff00ff` (Pink) - Top intelligent move (legit) - *Requires intelligence*
 * Best Move (fallback) - `#3f00ff`(Indigo) - Top engine move if intelligence is too low - *Requires intelligence*
-* Best Move - `#0080ff` (Blue) - Top engine move 
-* Excellent - `#00ff00` (Green) - Good move
-* Good - `#81c678` (Light green) - Alternative move
-* Decent - `#ffff00` (Yellow) - Fourth move 
-* Inaccuracy - `#ff6600` (Orange) - Fifth move
-* Error - `#ff0000` (Red) - Not in top list
+* Best Move - `#0080FF` (Blue) - Top engine move 
+* Excellent - `#00FF00` (Green) - Good move
+* Good - `#81C678` (Light green) - Alternative move
+* Decent - `#FFFF00` (Yellow) - Fourth move 
+* Inaccuracy - `#FF6600` (Orange) - Fifth move
+* Error - `#FF0000` (Red) - Not in top list
 
 The intelligent move is recommended - it is usually the most human move and is compatible with Stockfish and Leela (without Maia).
 The best move is the best move according to the engine in general.
